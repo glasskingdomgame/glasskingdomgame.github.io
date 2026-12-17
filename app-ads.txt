@@ -4,7 +4,7 @@ OWNERDOMAIN=glasskingdomgame.github.io
 
 ironsrc.com, 701779, DIRECT
 unity.com, 163595221, DIRECT, 96cabb5fbdde37a7
-google.com, pub-6531009169331902, DIRECT, f08c47fec0942fa0
+google.com, pub-3611530234295122, DIRECT, f08c47fec0942fa0
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
 playdigo.com, 1956, RESELLER
